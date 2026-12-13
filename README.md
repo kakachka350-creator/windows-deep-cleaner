@@ -39,3 +39,6 @@ Lightweight `.bat` + PowerShell scripts for deep cleaning Windows 10/11 system c
 1. Закройте браузеры, Discord и Steam.
 2. Скачайте нужный `.bat`-файл.
 3. Запустите двойным кликом — скрипт сам запросит права Администратора, очистит диск и покажет количество освобождённых гигабайт.
+## 📊 Real-World Results / Реальные результаты
+* **Disk C:** freed up to **~28 GB** (Windows Update cache, NVIDIA installers, browser & GPU shader caches).
+* **Disk D:** freed **30–40 GB** (stuck Steam downloads, unpacking temp files, and old game shader caches).
